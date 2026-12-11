@@ -1,5 +1,5 @@
 /**
- * Main JavaScript file for My Merlin Tutor Website
+ * Main JavaScript file for the Merlin Learning website
  * Handles navigation, form submission, and interactive elements
  */
 
@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Mobile menu toggle
     if (navToggle) {
         navToggle.addEventListener('click', function() {
-            navMenu.classList.add('show');
+            navMenu.classList.add('active');
             document.body.style.overflow = 'hidden'; // Prevent scrolling when menu is open
         });
     }
@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Close mobile menu
     if (navClose) {
         navClose.addEventListener('click', function() {
-            navMenu.classList.remove('show');
+            navMenu.classList.remove('active');
             document.body.style.overflow = 'auto'; // Restore scrolling
         });
     }
@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Close menu when clicking on nav links (mobile)
     navLinks.forEach(link => {
         link.addEventListener('click', function() {
-            navMenu.classList.remove('show');
+            navMenu.classList.remove('active');
             document.body.style.overflow = 'auto';
         });
     });
@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Close menu when clicking outside (mobile)
     document.addEventListener('click', function(e) {
         if (!navMenu.contains(e.target) && !navToggle.contains(e.target)) {
-            navMenu.classList.remove('show');
+            navMenu.classList.remove('active');
             document.body.style.overflow = 'auto';
         }
     });
@@ -197,8 +197,8 @@ document.addEventListener('DOMContentLoaded', function() {
             position: fixed;
             top: 100px;
             right: 20px;
-            background: ${type === 'success' ? '#10b981' : type === 'error' ? '#ef4444' : '#2563eb'};
-            color: white;
+            background: ${type === 'success' ? '#10b981' : type === 'error' ? '#ef4444' : '#d9ab56'};
+            color: ${type === 'info' ? '#142b18' : 'white'};
             padding: 1rem 1.5rem;
             border-radius: 0.5rem;
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
@@ -227,7 +227,7 @@ document.addEventListener('DOMContentLoaded', function() {
             .notification__close {
                 background: none;
                 border: none;
-                color: white;
+                color: inherit;
                 font-size: 1.5rem;
                 cursor: pointer;
                 padding: 0;
@@ -288,8 +288,8 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Escape key to close mobile menu
     document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && navMenu.classList.contains('show')) {
-            navMenu.classList.remove('show');
+        if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+            navMenu.classList.remove('active');
             document.body.style.overflow = 'auto';
         }
     });
@@ -298,7 +298,7 @@ document.addEventListener('DOMContentLoaded', function() {
     navToggle.addEventListener('keydown', function(e) {
         if (e.key === 'Enter' || e.key === ' ') {
             e.preventDefault();
-            navMenu.classList.add('show');
+            navMenu.classList.add('active');
             document.body.style.overflow = 'hidden';
             // Focus first nav link
             const firstNavLink = navMenu.querySelector('.nav__link');
@@ -392,8 +392,8 @@ document.addEventListener('DOMContentLoaded', function() {
             position: absolute;
             top: -40px;
             left: 6px;
-            background: #2563eb;
-            color: white;
+            background: #d9ab56;
+            color: #142b18;
             padding: 8px;
             text-decoration: none;
             border-radius: 4px;
@@ -413,5 +413,4 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-console.log('My Merlin Tutor Website - JavaScript loaded successfully!');
-
+console.log('Merlin Learning Website - JavaScript loaded successfully!');

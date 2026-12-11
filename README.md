@@ -1,11 +1,11 @@
-# Christy Winstead Tutoring Website
+# Merlin Learning Website
 
 A professional, responsive website for tutoring services in mathematics, science, computer skills, and chess. Built with clean HTML, CSS, and JavaScript for fast loading and easy maintenance.
 
 ## 🌟 Features
 
 - **Responsive Design**: Works perfectly on desktop, tablet, and mobile devices
-- **Professional Layout**: Clean, modern design with calming blue color scheme
+- **Professional Layout**: Clean, modern design with a forest green, warm gold, and cream color scheme
 - **Fast Loading**: Optimized for performance with minimal dependencies
 - **Accessible**: Built with accessibility best practices and keyboard navigation
 - **SEO Optimized**: Semantic HTML structure and meta tags for search engines
@@ -66,10 +66,10 @@ In the Contact section, update:
 ### 4. Customize Colors
 
 To change the color scheme, edit these CSS variables in `css/styles.css`:
-- Primary Blue: `#2563eb`
-- Light Blue: `#dbeafe`
-- Text Gray: `#6b7280`
-- Dark Gray: `#1f2937`
+- Forest Green: `#1d3822`
+- Warm Gold: `#d9ab56`
+- Cream Text: `#fff8e7`
+- Card Green: `#294a31`
 
 ## 🌐 Deployment Options
 
@@ -191,7 +191,7 @@ The website is fully responsive and includes:
 
 - **Clean Typography**: Inter font family for modern readability
 - **Smooth Animations**: Hover effects and scroll animations
-- **Professional Color Scheme**: Calming blues and neutrals
+- **Professional Color Scheme**: Forest green, warm gold, and cream
 - **Card-based Layout**: Easy to scan information architecture
 - **Visual Hierarchy**: Clear headings and content organization
 
@@ -240,7 +240,7 @@ If you need assistance:
 
 ## 📄 License
 
-This website template is created specifically for Christy Winstead Tutoring. Feel free to modify and use as needed for your tutoring business.
+This website is maintained for Merlin Learning. Feel free to modify and use as needed for your tutoring business.
 
 ## 🎯 Next Steps
 
@@ -255,4 +255,3 @@ This website template is created specifically for Christy Winstead Tutoring. Fee
 ---
 
 **Built with ❤️ for effective tutoring services**
-
