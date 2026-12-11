@@ -5,7 +5,7 @@ A professional, responsive website for tutoring services in mathematics, science
 ## 🌟 Features
 
 - **Responsive Design**: Works perfectly on desktop, tablet, and mobile devices
-- **Professional Layout**: Clean, modern design with a forest green, warm gold, and cream color scheme
+- **Professional Layout**: Clean, modern design with a parchment tan, forest green, and warm gold color scheme
 - **Fast Loading**: Optimized for performance with minimal dependencies
 - **Accessible**: Built with accessibility best practices and keyboard navigation
 - **SEO Optimized**: Semantic HTML structure and meta tags for search engines
@@ -66,10 +66,10 @@ In the Contact section, update:
 ### 4. Customize Colors
 
 To change the color scheme, edit these CSS variables in `css/styles.css`:
+- Parchment Tan: `#ecd3ab`
 - Forest Green: `#1d3822`
 - Warm Gold: `#d9ab56`
-- Cream Text: `#fff8e7`
-- Card Green: `#294a31`
+- Card Cream: `#f8e9cd`
 
 ## 🌐 Deployment Options
 
@@ -191,7 +191,7 @@ The website is fully responsive and includes:
 
 - **Clean Typography**: Inter font family for modern readability
 - **Smooth Animations**: Hover effects and scroll animations
-- **Professional Color Scheme**: Forest green, warm gold, and cream
+- **Professional Color Scheme**: Parchment tan, forest green, and warm gold
 - **Card-based Layout**: Easy to scan information architecture
 - **Visual Hierarchy**: Clear headings and content organization
 
